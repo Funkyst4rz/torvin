@@ -6,7 +6,7 @@
   "background": "Artisan de Guilde",
   "deity": "Azouth",
   "alignment": "Neutre Bon",
-  "level": 3,
+  "level": 4,
   "base": {
     "str": 8,
     "dex": 12,
@@ -23,7 +23,14 @@
     "wis": 0,
     "cha": 0
   },
-  "asi": {},
+  "asi": {
+    "4": {
+      "type": "asi",
+      "bonuses": {
+        "wis": 2
+      }
+    }
+  },
   "caManual": 14,
   "useCaAuto": true,
   "speed": 7.5,
@@ -40,17 +47,19 @@
     0,
     0
   ],
-  "hpCurrent": 26,
+  "hpCurrent": 33,
   "hpTemp": 0,
   "hpMaxBonus": 0,
   "slotsUsed": {
-    "1": 0,
-    "2": 0,
+    "1": 2,
+    "2": 1,
     "3": 0,
     "4": 0,
     "5": 0
   },
-  "spellChecks": {},
+  "spellChecks": {
+    "cs-holdperson": false
+  },
   "cdUsed": 0,
   "preparedSpells": {
     "0": [
@@ -198,7 +207,7 @@
   "attunedItems": [],
   "currency": {
     "pp": 0,
-    "gp": 109,
+    "gp": 122,
     "ep": 0,
     "sp": 0,
     "cp": 0
@@ -212,6 +221,11 @@
   ],
   "notes": "",
   "sessionNotes": [
+    {
+      "date": "2026-10-18",
+      "title": "",
+      "text": "On se reveil.\nOn fait quoi ?\n\nOn essai de rester dans le village en aidant. On discute avec le capitaine \n\nOn sait que dorin fabrique de l'encre. Qu'il a besoin de volontaires et que cela fatigue ces derniers.\n\nPlateau rocheux à l'est : plein de minerai\n\nOn a décrit notre mission à vosc le capitaine.\nIl nous fait confiance \n\nOn part du village vers l'est. Depuis un plateau on voit un feu d'un gros campement.\nOn a pu les empoisonné \nGuideon est énervé \n\nLes gardes ne sont pas bien. Ils sont en train d'essayer de monter un camp\n\nOn combat 10 personnes. 2 s'échappent.\n\nOn s'enfuit. On rencontre un nain Duenor.\nIl a un équipement d'aventurier. Il a un collier d'appartenance de Asteria.\nArmure de cuir\nGrande Arbalète \nBouclier hache \nIl n'aime pas havrefer\n\nTribu arbre pierre : nombreux, peuevrnt ternir une ville\nIls sont arrivés de l'ancien continent \nA des galeries avec des écrits de l'ancienne civilisation "
+    },
     {
       "date": "2026-09-27",
       "title": "",
