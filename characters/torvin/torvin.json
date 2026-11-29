@@ -51,15 +51,13 @@
   "hpTemp": 0,
   "hpMaxBonus": 0,
   "slotsUsed": {
-    "1": 2,
-    "2": 1,
+    "1": 0,
+    "2": 0,
     "3": 0,
     "4": 0,
     "5": 0
   },
-  "spellChecks": {
-    "cs-holdperson": false
-  },
+  "spellChecks": {},
   "cdUsed": 0,
   "preparedSpells": {
     "0": [
@@ -88,17 +86,23 @@
       },
       {
         "id": "curewounds"
+      },
+      {
+        "id": "sanctuary"
+      },
+      {
+        "id": "guidingbolt"
       }
     ],
     "2": [
-      {
-        "id": "blinddeaf"
-      },
       {
         "id": "silence"
       },
       {
         "id": "holdperson"
+      },
+      {
+        "id": "prayerheal"
       }
     ],
     "3": [],
