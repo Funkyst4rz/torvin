@@ -77,14 +77,17 @@
       },
       {
         "id": "prestidigitation"
+      },
+      {
+        "id": "sacredflame"
       }
     ],
     "1": [
       {
-        "id": "bane"
+        "id": "healingword"
       },
       {
-        "id": "healingword"
+        "id": "curewounds"
       }
     ],
     "2": [
@@ -224,7 +227,7 @@
     {
       "date": "2026-10-18",
       "title": "",
-      "text": "On se reveil.\nOn fait quoi ?\n\nOn essai de rester dans le village en aidant. On discute avec le capitaine \n\nOn sait que dorin fabrique de l'encre. Qu'il a besoin de volontaires et que cela fatigue ces derniers.\n\nPlateau rocheux à l'est : plein de minerai\n\nOn a décrit notre mission à vosc le capitaine.\nIl nous fait confiance \n\nOn part du village vers l'est. Depuis un plateau on voit un feu d'un gros campement.\nOn a pu les empoisonné \nGuideon est énervé \n\nLes gardes ne sont pas bien. Ils sont en train d'essayer de monter un camp\n\nOn combat 10 personnes. 2 s'échappent.\n\nOn s'enfuit. On rencontre un nain Duenor.\nIl a un équipement d'aventurier. Il a un collier d'appartenance de Asteria.\nArmure de cuir\nGrande Arbalète \nBouclier hache \nIl n'aime pas havrefer\n\nTribu arbre pierre : nombreux, peuevrnt ternir une ville\nIls sont arrivés de l'ancien continent \nA des galeries avec des écrits de l'ancienne civilisation "
+      "text": "On se reveil.\nOn fait quoi ?\n\nOn essai de rester dans le village en aidant. On discute avec le capitaine \n\nOn sait que dorin fabrique de l'encre. Qu'il a besoin de volontaires et que cela fatigue ces derniers.\n\nPlateau rocheux à l'est : plein de minerai\n\nOn a décrit notre mission à vosc le capitaine.\nIl nous fait confiance \n\nOn part du village vers l'est. Depuis un plateau on voit un feu d'un gros campement.\nOn a pu les empoisonné \nGuideon est énervé \n\nLes gardes ne sont pas bien. Ils sont en train d'essayer de monter un camp\n\nOn combat 10 personnes. 2 s'échappent.\n\nOn s'enfuit. On rencontre un nain Duenor.\nIl a un équipement d'aventurier. Il a un collier d'appartenance de Asteria.\nArmure de cuir\nGrande Arbalète \nBouclier hache \nIl n'aime pas havrefer\n\nTribu arbre pierre : nombreux, peuvent ternir une ville\nIls sont arrivés de l'ancien continent \nA des galeries avec des écrits de l'ancienne civilisation "
     },
     {
       "date": "2026-09-27",
