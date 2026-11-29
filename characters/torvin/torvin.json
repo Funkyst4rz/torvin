@@ -47,18 +47,18 @@
     0,
     0
   ],
-  "hpCurrent": 33,
+  "hpCurrent": 23,
   "hpTemp": 0,
   "hpMaxBonus": 0,
   "slotsUsed": {
-    "1": 1,
-    "2": 1,
+    "1": 4,
+    "2": 2,
     "3": 0,
     "4": 0,
     "5": 0
   },
   "spellChecks": {},
-  "cdUsed": 0,
+  "cdUsed": 1,
   "preparedSpells": {
     "0": [
       {
@@ -121,7 +121,7 @@
     "intuition",
     "persuasion"
   ],
-  "concentration": "Arme magique",
+  "concentration": null,
   "conditions": [],
   "conditionDurations": {},
   "deathSaves": {
@@ -209,12 +209,14 @@
     "1 poison dd 13 3d6",
     "lettre de guilde",
     "encre magique",
-    "plan tatouage de précision"
+    "plan tatouage de précision",
+    "2 grenade 8d4, carre 3x3",
+    "encore assez de poudre pour en faire 2 autres"
   ],
   "attunedItems": [],
   "currency": {
     "pp": 0,
-    "gp": 122,
+    "gp": 102,
     "ep": 0,
     "sp": 0,
     "cp": 0
@@ -231,7 +233,7 @@
     {
       "date": "2026-11-29",
       "title": "",
-      "text": "Y'avais une drakeide druide de 1m80\nEddie\n\nDuenor prépare le petit déjeuner. Il nous propose de l'aider à éliminer les prospecteurs.\n\nIl me donnerait accès aux recherches de Asteria.\n\nDans les cavernes prospectés y'a des monstres des ténèbres attiré par les pierres magiques de l'ancienne civilisation.\n\nOn va voir leur camp, s'ils sont malade, combien ils sont.\n"
+      "text": "Y'avais une drakeide druide de 1m80\nEddie\n\nDuenor prépare le petit déjeuner. Il nous propose de l'aider à éliminer les prospecteurs.\n\nIl me donnerait accès aux recherches de Asteria.\n\nDans les cavernes prospectés y'a des monstres des ténèbres attiré par les pierres magiques de l'ancienne civilisation.\n\nOn va voir leur camp, s'ils sont malade, combien ils sont.\n\nOn a combattu dans les grottes. Les prospecteurs, une liche.\nOn a fuit la liche.\n\nEn sortant le camp de base des prospecteurs a brûlé, on a été investiguer avec guideon.\n\nGuideon et ellara ont été revoir le camp\nIls se sont fait attaqués par des poches de cadavres.\nGuideon a vu un humanoide en plaque.\n\nJ'ai lu un livre sur la nécromancie. Il existe des créatures pour créer des morts vivants.\nDans les plus dangereuses : chevalier de la mort. Ca correspond à ce que peux dire guideon.\nA confirmer \n\nOn décide de partir vers asteria.\nOn voit les restes d'une caravane brûlé sur la route.\nY'a un dragon bleu qui revient. Il se métamorphose en humain et se dirige vers le chariot ou est caché ellara.\n"
     },
     {
       "date": "2026-10-18",
